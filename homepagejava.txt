@@ -1,0 +1,84 @@
+package com.example.food;
+
+import androidx.appcompat.app.AppCompatActivity;
+
+import android.content.Intent;
+import android.os.Bundle;
+import android.view.View;
+import android.widget.ImageView;
+import android.widget.TextView;
+
+public class homepage extends AppCompatActivity {
+    ImageView im_pizza,im_burger,im_icecream,im_shake,im_drink,im_pastry,im_fries;
+    TextView tv_profile;
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_homepage);
+        im_pizza=findViewById(R.id.pizza);
+        im_burger=findViewById(R.id.burger);
+        im_icecream=findViewById(R.id.icecream);
+        im_shake=findViewById(R.id.shake);
+        im_drink=findViewById(R.id.drink);
+        im_pastry=findViewById(R.id.pastry);
+        im_fries=findViewById(R.id.fries);
+
+        im_pizza.setOnClickListener(new View.OnClickListener(){
+            @Override
+            public void onClick(View view)
+            {
+                Intent i=new Intent(homepage.this,pizzaItem.class);
+                startActivity(i);
+            }                                     }
+        );
+        im_fries.setOnClickListener(new View.OnClickListener(){
+            @Override
+            public void onClick(View view)
+            {
+                Intent i=new Intent(homepage.this,frenchfries.class);
+                startActivity(i);
+            }                                     }
+        );
+        im_burger.setOnClickListener(new View.OnClickListener(){
+            @Override
+            public void onClick(View view)
+            {
+                Intent i=new Intent(homepage.this,burgeritem.class);
+                startActivity(i);
+            }                                     }
+        );
+        im_icecream.setOnClickListener(new View.OnClickListener(){
+            @Override
+            public void onClick(View view)
+            {
+                Intent i=new Intent(homepage.this,icecream.class);
+                startActivity(i);
+            }                                     }
+        );
+        im_shake.setOnClickListener(new View.OnClickListener(){
+            @Override
+            public void onClick(View view)
+            {
+                Intent i=new Intent(homepage.this,shake.class);
+                startActivity(i);
+            }                                     }
+        );
+        im_drink.setOnClickListener(new View.OnClickListener(){
+            @Override
+            public void onClick(View view)
+            {
+                Intent i=new Intent(homepage.this,drink.class);
+                startActivity(i);
+            }                                     }
+        );
+        im_pastry.setOnClickListener(new View.OnClickListener(){
+            @Override
+            public void onClick(View view)
+            {
+                Intent i=new Intent(homepage.this,cake.class);
+                startActivity(i);
+            }                                     }
+        );
+
+    }
+}

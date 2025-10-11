@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".homepage">
+
+
+    <ScrollView
+        android:id="@+id/l1"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/color"
+        android:fillViewport="true"
+        app:layout_editor_absoluteX="1dp"
+        app:layout_editor_absoluteY="1dp"
+        tools:context=".homepage"
+        tools:visibility="visible">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            tools:context=".homepage">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="57dp"
+                android:background="#d4b7c3"
+                android:gravity="center"
+                android:text="HOME PAGE"
+                android:textSize="30dp"
+                android:textStyle="bold" />
+
+
+            <ImageView
+                android:id="@+id/pizza"
+                android:layout_width="280dp"
+                android:layout_height="200dp"
+                android:layout_marginLeft="40dp"
+                android:layout_marginTop="50dp"
+                android:layout_weight="2"
+                android:src="@drawable/pizza" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Pizza"
+                android:textSize="40dp" />
+
+            <ImageView
+                android:id="@+id/burger"
+                android:layout_width="280dp"
+                android:layout_height="200dp"
+                android:layout_marginLeft="40dp"
+                android:layout_marginTop="50dp"
+                android:layout_weight="2"
+                android:src="@drawable/burger" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Burger"
+                android:textSize="40dp" />
+
+            <ImageView
+                android:id="@+id/icecream"
+                android:layout_width="280dp"
+                android:layout_height="200dp"
+                android:layout_marginLeft="40dp"
+                android:layout_marginTop="50dp"
+                android:layout_weight="2"
+                android:src="@drawable/icecream" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="ice cream"
+                android:textSize="40dp" />
+
+            <ImageView
+                android:id="@+id/shake"
+                android:layout_width="280dp"
+                android:layout_height="200dp"
+                android:layout_marginLeft="40dp"
+                android:layout_marginTop="50dp"
+                android:layout_weight="2"
+                android:src="@drawable/shake" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Shake"
+                android:textSize="40dp" />
+
+            <ImageView
+                android:id="@+id/fries"
+                android:layout_width="280dp"
+                android:layout_height="200dp"
+                android:layout_marginLeft="40dp"
+                android:layout_marginTop="50dp"
+                android:layout_weight="2"
+                android:src="@drawable/frenchfries" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="French Fries"
+                android:textSize="40dp" />
+
+            <ImageView
+                android:id="@+id/pastry"
+                android:layout_width="280dp"
+                android:layout_height="200dp"
+                android:layout_marginLeft="40dp"
+                android:layout_marginTop="50dp"
+                android:layout_weight="2"
+                android:src="@drawable/pastry" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Pastries"
+                android:textSize="40dp" />
+
+            <ImageView
+                android:id="@+id/drink"
+                android:layout_width="280dp"
+                android:layout_height="200dp"
+                android:layout_marginLeft="40dp"
+                android:layout_marginTop="50dp"
+                android:layout_weight="2"
+                android:src="@drawable/drink" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Drinks"
+                android:textSize="40dp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+
+</RelativeLayout>
